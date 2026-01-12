@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Dictionary App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
+        <h1 class="text-3xl font-bold text-center text-indigo-600 mb-6">Word Finder</h1>
+        
+        <div class="flex gap-2 mb-6">
+            <input type="text" id="wordInput" placeholder="Enter an English word..." 
+                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <button id="searchBtn" 
+                class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">
+                Search
+            </button>
+        </div>
+
+        <div id="result" class="hidden space-y-4">
+            <div class="flex justify-between items-center">
+                <div>
+                    <h2 id="wordTitle" class="text-2xl font-bold capitalize"></h2>
+                    <p id="phonetic" class="text-indigo-500 italic"></p>
+                </div>
+                <button id="audioBtn" class="hidden bg-indigo-100 p-2 rounded-full hover:bg-indigo-200 transition">
+                    🔊 Play
+                </button>
+            </div>
+
+            <div class="border-t pt-4">
+                <p class="font-semibold text-gray-700">Part of Speech: <span id="pos" class="font-normal text-indigo-600"></span></p>
+                <div class="mt-2">
+                    <p class="font-semibold">Meaning:</p>
+                    <p id="definition" class="text-gray-600"></p>
+                </div>
+                <div class="mt-2 bg-gray-50 p-3 rounded italic border-l-4 border-indigo-500">
+                    <p class="font-semibold not-italic">Example:</p>
+                    <p id="example" class="text-gray-600"></p>
+                </div>
+            </div>
+        </div>
+
+        <p id="errorMsg" class="hidden text-red-500 text-center mt-4 font-medium"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
